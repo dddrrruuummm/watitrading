@@ -1,0 +1,230 @@
+/* Purchasing information, company record and correspondence */
+.about-intro,
+.legal {
+  padding-block: clamp(46px, 5vw, 90px) var(--section);
+}
+.about-intro {
+  padding-bottom: 0;
+}
+.about-intro .intro {
+  max-width: 68ch;
+}
+.about-intro .photo {
+  margin-top: clamp(30px, 3.2vw, 60px);
+  aspect-ratio: 3.2/1;
+}
+.about-intro img {
+  object-position: 50% 64%;
+}
+.record,
+.split-intro,
+.steps,
+.contact {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6vw;
+  padding-block: var(--section);
+}
+.record > h2 {
+  grid-column: 1/-1;
+}
+.record {
+  align-items: start;
+  row-gap: 0;
+  padding-bottom: 0;
+}
+.business {
+  margin-top: 34px;
+}
+.business > div {
+  padding-block: 16px;
+  border-top: 1px solid var(--edge);
+  display: grid;
+  gap: 8px;
+  grid-template-columns: 34% 1fr;
+}
+.business dt {
+  font-size: 15px;
+  line-height: 1.4;
+  color: var(--muted);
+  padding-top: 3px;
+}
+.business dd {
+  font-weight: 500;
+  font-size: clamp(17px, 1.38vw, 23px);
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.business a:hover {
+  text-decoration: underline;
+}
+.business .map-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 15px;
+  text-decoration: underline;
+  padding-block: 8px;
+}
+.about-link {
+  padding-block: 22px var(--section);
+}
+.split-intro {
+  align-items: center;
+  grid-template-columns: 1fr 1.15fr;
+  padding-block: clamp(42px, 5vw, 86px);
+}
+.split-intro .photo {
+  aspect-ratio: 1.3;
+}
+.split-intro .action {
+  margin-top: 32px;
+}
+.steps {
+  grid-template-columns: 1fr 1.45fr;
+}
+.steps .action {
+  margin-top: 22px;
+}
+.steps details {
+  border-top: 1px solid var(--ink);
+}
+.steps details:last-child {
+  border-bottom: 1px solid var(--ink);
+}
+.steps summary {
+  display: flex;
+  min-height: 76px;
+  align-items: center;
+  gap: 24px;
+  justify-content: space-between;
+  cursor: pointer;
+  list-style: none;
+  font-size: clamp(21px, 1.75vw, 29px);
+  font-weight: 500;
+  line-height: 1.25;
+  letter-spacing: -0.03em;
+}
+.steps summary::-webkit-details-marker {
+  display: none;
+}
+.steps summary:after {
+  content: "+";
+  font-weight: 400;
+  font-size: 30px;
+}
+.steps details[open] summary:after {
+  content: "−";
+}
+.steps details p,
+.retail p,
+.legal p {
+  color: var(--muted);
+  font-size: clamp(17px, 1.33vw, 22px);
+  line-height: 1.55;
+}
+.steps details p {
+  max-width: 59ch;
+  padding-bottom: 28px;
+}
+.retail {
+  padding-block: var(--section);
+}
+.retail p {
+  max-width: 55ch;
+  margin-block: 20px;
+}
+.contact {
+  grid-template-columns: minmax(0, 0.78fr) minmax(0, 1.22fr);
+  gap: clamp(40px, 6.35vw, 108px);
+  padding-top: clamp(48px, 5.5vw, 94px);
+}
+.contact .business > div {
+  grid-template-columns: 1fr;
+  gap: 5px;
+}
+#quote {
+  scroll-margin-top: 30px;
+}
+#quote:has(form[hidden]) > h2 {
+  display: none;
+}
+#quote > h2 {
+  font-size: clamp(34px, 3vw, 54px);
+  margin-bottom: 30px;
+}
+.legal {
+  max-width: 780px;
+}
+.legal h1 {
+  margin-bottom: 32px;
+}
+.legal h2 {
+  font-size: clamp(24px, 2vw, 32px);
+  margin-top: 38px;
+  letter-spacing: -0.022em;
+}
+.legal p {
+  margin-top: 12px;
+}
+.legal a {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 1090px) {
+  .business > div {
+    grid-template-columns: 1fr;
+    gap: 5px;
+  }
+
+  .split-intro .photo {
+    aspect-ratio: 1.05;
+  }
+}
+@media (max-width: 760px) {
+  .record,
+  .split-intro,
+  .steps,
+  .contact {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .about-intro .photo {
+    aspect-ratio: 1.43;
+  }
+  .business,
+  .record > .business {
+    margin-top: 24px;
+  }
+  .record {
+    gap: 0;
+  }
+  .record > .business:last-child {
+    margin: 0;
+  }
+  .about-link {
+    padding-top: 8px;
+  }
+  .steps summary {
+    min-height: 71px;
+  }
+  .steps .action {
+    margin-top: 12px;
+  }
+  .split-intro .photo {
+    aspect-ratio: 1.35;
+  }
+  .contact {
+    gap: 36px;
+  }
+  #quote {
+    border-top: 1px solid var(--ink);
+    padding-top: 34px;
+    scroll-margin-top: 0;
+  }
+  #quote > h2 {
+    margin-bottom: 22px;
+  }
+  .legal h1 {
+    font-size: clamp(38px, 10.2vw, 54px);
+  }
+}
